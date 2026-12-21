@@ -69,11 +69,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/hakien2525-pixel/giasu-AI-">
+  <a href="https://github.com/hakien2525-pixel/sacviet-main">
     <picture>
     <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
-    <img src="profile/cards/project-3-light.svg" alt="giasu-AI- project card" width="49%" />
+    <img src="profile/cards/project-3-light.svg" alt="sacviet-main project card" width="49%" />
   </picture>
   </a>
   <a href="https://github.com/hakien2525-pixel/Porttofile">

@@ -59,12 +59,12 @@
       "tags": ["Banking", "eKYC", "TypeScript"]
     },
     {
-      "name": "giasu-AI-",
-      "url": "https://github.com/hakien2525-pixel/giasu-AI-",
-      "description": "Virtual AI tutor platform helping students study interactively with LLMs and Python.",
+      "name": "sacviet-main",
+      "url": "https://github.com/hakien2525-pixel/sacviet-main",
+      "description": "Vietnamese cultural showcase & AI web platform built with React, Tailwind CSS, and Supabase.",
       "language": "TypeScript",
       "languageColor": "#7C3AED",
-      "tags": ["LLMs", "EdTech", "Python"]
+      "tags": ["Web App", "Gemini AI", "Supabase"]
     },
     {
       "name": "Porttofile",
