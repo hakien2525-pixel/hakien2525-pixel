@@ -1,0 +1,503 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 344" width="1280" height="344" role="img" aria-label="HA KIEN - Contribution Streak">
+  <title>HA KIEN - Contribution Streak</title>
+  <style>
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  src: url('data:font/woff2;base64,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') format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 700;
+  src: url('data:font/woff2;base64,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') format('woff2');
+}
+    * { box-sizing: border-box; }
+    text { font-family: 'JetBrains Mono', monospace; }
+@keyframes yw0 { 0%, 1.5% { opacity: 0.15; transform: scale(0.65); } 5.0%, 86.0% { opacity: 1; transform: scale(1) translate(0, 0); } 91.0%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw0 { transform-box: fill-box; transform-origin: center; animation: yw0 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw1 { 0%, 2.5% { opacity: 0.15; transform: scale(0.65); } 6.0%, 86.3% { opacity: 1; transform: scale(1) translate(0, 0); } 91.3%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw1 { transform-box: fill-box; transform-origin: center; animation: yw1 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw2 { 0%, 3.5% { opacity: 0.15; transform: scale(0.65); } 7.0%, 86.5% { opacity: 1; transform: scale(1) translate(0, 0); } 91.5%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw2 { transform-box: fill-box; transform-origin: center; animation: yw2 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw3 { 0%, 4.5% { opacity: 0.15; transform: scale(0.65); } 8.0%, 86.8% { opacity: 1; transform: scale(1) translate(0, 0); } 91.8%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw3 { transform-box: fill-box; transform-origin: center; animation: yw3 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw4 { 0%, 5.5% { opacity: 0.15; transform: scale(0.65); } 9.0%, 87.1% { opacity: 1; transform: scale(1) translate(0, 0); } 92.1%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw4 { transform-box: fill-box; transform-origin: center; animation: yw4 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw5 { 0%, 6.5% { opacity: 0.15; transform: scale(0.65); } 10.0%, 87.3% { opacity: 1; transform: scale(1) translate(0, 0); } 92.3%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw5 { transform-box: fill-box; transform-origin: center; animation: yw5 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw6 { 0%, 7.5% { opacity: 0.15; transform: scale(0.65); } 11.0%, 87.6% { opacity: 1; transform: scale(1) translate(0, 0); } 92.6%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw6 { transform-box: fill-box; transform-origin: center; animation: yw6 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw7 { 0%, 8.5% { opacity: 0.15; transform: scale(0.65); } 12.0%, 87.9% { opacity: 1; transform: scale(1) translate(0, 0); } 92.9%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw7 { transform-box: fill-box; transform-origin: center; animation: yw7 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw8 { 0%, 9.5% { opacity: 0.15; transform: scale(0.65); } 13.0%, 88.1% { opacity: 1; transform: scale(1) translate(0, 0); } 93.1%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw8 { transform-box: fill-box; transform-origin: center; animation: yw8 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw9 { 0%, 10.5% { opacity: 0.15; transform: scale(0.65); } 14.0%, 88.4% { opacity: 1; transform: scale(1) translate(0, 0); } 93.4%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw9 { transform-box: fill-box; transform-origin: center; animation: yw9 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw10 { 0%, 11.5% { opacity: 0.15; transform: scale(0.65); } 15.0%, 88.7% { opacity: 1; transform: scale(1) translate(0, 0); } 93.7%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw10 { transform-box: fill-box; transform-origin: center; animation: yw10 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw11 { 0%, 12.5% { opacity: 0.15; transform: scale(0.65); } 16.0%, 88.9% { opacity: 1; transform: scale(1) translate(0, 0); } 93.9%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw11 { transform-box: fill-box; transform-origin: center; animation: yw11 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw12 { 0%, 13.5% { opacity: 0.15; transform: scale(0.65); } 17.0%, 89.2% { opacity: 1; transform: scale(1) translate(0, 0); } 94.2%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw12 { transform-box: fill-box; transform-origin: center; animation: yw12 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw13 { 0%, 14.5% { opacity: 0.15; transform: scale(0.65); } 18.0%, 89.5% { opacity: 1; transform: scale(1) translate(0, 0); } 94.5%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw13 { transform-box: fill-box; transform-origin: center; animation: yw13 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw14 { 0%, 15.5% { opacity: 0.15; transform: scale(0.65); } 19.0%, 89.7% { opacity: 1; transform: scale(1) translate(0, 0); } 94.7%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw14 { transform-box: fill-box; transform-origin: center; animation: yw14 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes yw15 { 0%, 16.5% { opacity: 0.15; transform: scale(0.65); } 20.0%, 90.0% { opacity: 1; transform: scale(1) translate(0, 0); } 95.0%, 100% { opacity: 0.15; transform: scale(0.65); } }
+.yw15 { transform-box: fill-box; transform-origin: center; animation: yw15 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }@keyframes ls0 { 0%, 18.0% { opacity: 0; transform: scale(0.5); } 20.5%, 86.0% { opacity: 1; transform: scale(1.06); } 90.0%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls0 { transform-box: fill-box; transform-origin: center; animation: ls0 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls1 { 0%, 19.1% { opacity: 0; transform: scale(0.5); } 21.6%, 86.2% { opacity: 1; transform: scale(1.06); } 90.2%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls1 { transform-box: fill-box; transform-origin: center; animation: ls1 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls2 { 0%, 20.1% { opacity: 0; transform: scale(0.5); } 22.6%, 86.4% { opacity: 1; transform: scale(1.06); } 90.4%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls2 { transform-box: fill-box; transform-origin: center; animation: ls2 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls3 { 0%, 21.2% { opacity: 0; transform: scale(0.5); } 23.7%, 86.6% { opacity: 1; transform: scale(1.06); } 90.6%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls3 { transform-box: fill-box; transform-origin: center; animation: ls3 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls4 { 0%, 22.3% { opacity: 0; transform: scale(0.5); } 24.8%, 86.8% { opacity: 1; transform: scale(1.06); } 90.8%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls4 { transform-box: fill-box; transform-origin: center; animation: ls4 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls5 { 0%, 23.3% { opacity: 0; transform: scale(0.5); } 25.8%, 87.0% { opacity: 1; transform: scale(1.06); } 91.0%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls5 { transform-box: fill-box; transform-origin: center; animation: ls5 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls6 { 0%, 24.4% { opacity: 0; transform: scale(0.5); } 26.9%, 87.2% { opacity: 1; transform: scale(1.06); } 91.2%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls6 { transform-box: fill-box; transform-origin: center; animation: ls6 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls7 { 0%, 25.5% { opacity: 0; transform: scale(0.5); } 28.0%, 87.4% { opacity: 1; transform: scale(1.06); } 91.4%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls7 { transform-box: fill-box; transform-origin: center; animation: ls7 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls8 { 0%, 26.5% { opacity: 0; transform: scale(0.5); } 29.0%, 87.6% { opacity: 1; transform: scale(1.06); } 91.6%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls8 { transform-box: fill-box; transform-origin: center; animation: ls8 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls9 { 0%, 27.6% { opacity: 0; transform: scale(0.5); } 30.1%, 87.8% { opacity: 1; transform: scale(1.06); } 91.8%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls9 { transform-box: fill-box; transform-origin: center; animation: ls9 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls10 { 0%, 28.7% { opacity: 0; transform: scale(0.5); } 31.2%, 88.0% { opacity: 1; transform: scale(1.06); } 92.0%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls10 { transform-box: fill-box; transform-origin: center; animation: ls10 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls11 { 0%, 29.7% { opacity: 0; transform: scale(0.5); } 32.2%, 88.2% { opacity: 1; transform: scale(1.06); } 92.2%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls11 { transform-box: fill-box; transform-origin: center; animation: ls11 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls12 { 0%, 30.8% { opacity: 0; transform: scale(0.5); } 33.3%, 88.4% { opacity: 1; transform: scale(1.06); } 92.4%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls12 { transform-box: fill-box; transform-origin: center; animation: ls12 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls13 { 0%, 31.9% { opacity: 0; transform: scale(0.5); } 34.4%, 88.6% { opacity: 1; transform: scale(1.06); } 92.6%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls13 { transform-box: fill-box; transform-origin: center; animation: ls13 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls14 { 0%, 32.9% { opacity: 0; transform: scale(0.5); } 35.4%, 88.8% { opacity: 1; transform: scale(1.06); } 92.8%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls14 { transform-box: fill-box; transform-origin: center; animation: ls14 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+@keyframes ls15 { 0%, 34.0% { opacity: 0; transform: scale(0.5); } 36.5%, 89.0% { opacity: 1; transform: scale(1.06); } 93.0%, 100% { opacity: 0; transform: scale(0.5); } }
+.ls15 { transform-box: fill-box; transform-origin: center; animation: ls15 12s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="1278.5" height="342.5" rx="16" fill="#FFFFFF" stroke="#E4D7F5" stroke-width="1.5" />
+
+  <rect x="36" y="28" width="14" height="14" rx="3.5" fill="#7C3AED" />
+  <text x="60" y="41" font-size="17" font-weight="700" fill="#1E1035">CONTRIBUTION STREAK</text>
+  <g transform="translate(1148, 22)">
+    <rect x="0" y="0" width="96" height="22" rx="6" fill="#EDE9FE" stroke="#E4D7F5" stroke-width="1" />
+    <rect x="8" y="7" width="8" height="8" rx="2" fill="#7C3AED" />
+    <text x="22" y="15" font-size="10.5" font-weight="700" fill="#6E5A8A">Sample data</text>
+  </g>
+  <rect class="yw0" x="36.0" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="36.0" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="36.0" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw0" x="36.0" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="36.0" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="36.0" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="36.0" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="58.8" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="58.8" y="96.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw0" x="58.8" y="119.6" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw0" x="58.8" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw0" x="58.8" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw0" x="58.8" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw0" x="58.8" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw0" x="81.6" y="74.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw0" x="81.6" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="81.6" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="81.6" y="142.4" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw0" x="81.6" y="165.2" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw0" x="81.6" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw0" x="81.6" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw0" x="104.4" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="104.4" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw0" x="104.4" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="104.4" y="142.4" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw0" x="104.4" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw0" x="104.4" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw0" x="104.4" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw1" x="127.2" y="74.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw1" x="127.2" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw1" x="127.2" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw1" x="127.2" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw1" x="127.2" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw1" x="127.2" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw1" x="127.2" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw1" x="150.0" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw1" x="150.0" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw1" x="150.0" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw1" x="150.0" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw1" x="150.0" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw1" x="150.0" y="188.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw1" x="150.0" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw1" x="172.8" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw1" x="172.8" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw1" x="172.8" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw1" x="172.8" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw1" x="172.8" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw1" x="172.8" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw1" x="172.8" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw2" x="195.6" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="195.6" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="195.6" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="195.6" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="195.6" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="195.6" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="195.6" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw2" x="218.4" y="74.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw2" x="218.4" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="218.4" y="119.6" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw2" x="218.4" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw2" x="218.4" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="218.4" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="218.4" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="241.2" y="74.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw2" x="241.2" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="241.2" y="119.6" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw2" x="241.2" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw2" x="241.2" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="241.2" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw2" x="241.2" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="264.0" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="264.0" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw2" x="264.0" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="264.0" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw2" x="264.0" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw2" x="264.0" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw2" x="264.0" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw3" x="286.8" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw3" x="286.8" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw3" x="286.8" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw3" x="286.8" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw3" x="286.8" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw3" x="286.8" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw3" x="286.8" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw3" x="309.6" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw3" x="309.6" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw3" x="309.6" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw3" x="309.6" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw3" x="309.6" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw3" x="309.6" y="188.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw3" x="309.6" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw3" x="332.4" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw3" x="332.4" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw3" x="332.4" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw3" x="332.4" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw3" x="332.4" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw3" x="332.4" y="188.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw3" x="332.4" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw4" x="355.2" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="355.2" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="355.2" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="355.2" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw4" x="355.2" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw4" x="355.2" y="188.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw4" x="355.2" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="378.0" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="378.0" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw4" x="378.0" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="378.0" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="378.0" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="378.0" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw4" x="378.0" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="400.8" y="74.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw4" x="400.8" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="400.8" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw4" x="400.8" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw4" x="400.8" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw4" x="400.8" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw4" x="400.8" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="423.6" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="423.6" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="423.6" y="119.6" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw4" x="423.6" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw4" x="423.6" y="165.2" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw4" x="423.6" y="188.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw4" x="423.6" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw5" x="446.4" y="74.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw5" x="446.4" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw5" x="446.4" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw5" x="446.4" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw5" x="446.4" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw5" x="446.4" y="188.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw5" x="446.4" y="210.8" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw5" x="469.2" y="74.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw5" x="469.2" y="96.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw5" x="469.2" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw5" x="469.2" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw5" x="469.2" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw5" x="469.2" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw5" x="469.2" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw5" x="492.0" y="74.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw5" x="492.0" y="96.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw5" x="492.0" y="119.6" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw5" x="492.0" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw5" x="492.0" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw5" x="492.0" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw5" x="492.0" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw6" x="514.8" y="74.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw6" x="514.8" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw6" x="514.8" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw6" x="514.8" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw6" x="514.8" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw6" x="514.8" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw6" x="514.8" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw6" x="537.6" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw6" x="537.6" y="96.8" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw6" x="537.6" y="119.6" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw6" x="537.6" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw6" x="537.6" y="165.2" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw6" x="537.6" y="188.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw6" x="537.6" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw6" x="560.4" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw6" x="560.4" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw6" x="560.4" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw6" x="560.4" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw6" x="560.4" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw6" x="560.4" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw6" x="560.4" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw6" x="583.2" y="74.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw6" x="583.2" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw6" x="583.2" y="119.6" width="18" height="18" rx="3.5" fill="#7C3AED" />
+  <rect class="yw6" x="583.2" y="142.4" width="18" height="18" rx="3.5" fill="#7C3AED" />
+  <rect class="yw6" x="583.2" y="165.2" width="18" height="18" rx="3.5" fill="#7C3AED" />
+  <rect class="yw6" x="583.2" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw6" x="583.2" y="210.8" width="18" height="18" rx="3.5" fill="#7C3AED" />
+  <rect class="yw7" x="606.0" y="74.0" width="18" height="18" rx="3.5" fill="#7C3AED" />
+  <rect class="yw7" x="606.0" y="96.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw7" x="606.0" y="119.6" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw7" x="606.0" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw7" x="606.0" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw7" x="606.0" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw7" x="606.0" y="210.8" width="18" height="18" rx="3.5" fill="#7C3AED" />
+  <rect class="yw7" x="628.8" y="74.0" width="18" height="18" rx="3.5" fill="#7C3AED" />
+  <rect class="yw7" x="628.8" y="96.8" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw7" x="628.8" y="119.6" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw7" x="628.8" y="142.4" width="18" height="18" rx="3.5" fill="#7C3AED" />
+  <rect class="yw7" x="628.8" y="165.2" width="18" height="18" rx="3.5" fill="#7C3AED" />
+  <rect class="yw7" x="628.8" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw7" x="628.8" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw7" x="651.6" y="74.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw7" x="651.6" y="96.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw7" x="651.6" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw7" x="651.6" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw7" x="651.6" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw7" x="651.6" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw7" x="651.6" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="674.4" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="674.4" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="674.4" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="674.4" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="674.4" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="674.4" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw8" x="674.4" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw8" x="697.2" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw8" x="697.2" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="697.2" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw8" x="697.2" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="697.2" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="697.2" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw8" x="697.2" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw8" x="720.0" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw8" x="720.0" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw8" x="720.0" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="720.0" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw8" x="720.0" y="165.2" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw8" x="720.0" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw8" x="720.0" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw8" x="742.8" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="742.8" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw8" x="742.8" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw8" x="742.8" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw8" x="742.8" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="742.8" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw8" x="742.8" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw9" x="765.6" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw9" x="765.6" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw9" x="765.6" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw9" x="765.6" y="142.4" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw9" x="765.6" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw9" x="765.6" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw9" x="765.6" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw9" x="788.4" y="74.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw9" x="788.4" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw9" x="788.4" y="119.6" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw9" x="788.4" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw9" x="788.4" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw9" x="788.4" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw9" x="788.4" y="210.8" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw9" x="811.2" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw9" x="811.2" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw9" x="811.2" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw9" x="811.2" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw9" x="811.2" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw9" x="811.2" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw9" x="811.2" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw10" x="834.0" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="834.0" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw10" x="834.0" y="119.6" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw10" x="834.0" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw10" x="834.0" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw10" x="834.0" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw10" x="834.0" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw10" x="856.8" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw10" x="856.8" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="856.8" y="119.6" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw10" x="856.8" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="856.8" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw10" x="856.8" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw10" x="856.8" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="879.6" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="879.6" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="879.6" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="879.6" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw10" x="879.6" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw10" x="879.6" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="879.6" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="902.4" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="902.4" y="96.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw10" x="902.4" y="119.6" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw10" x="902.4" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="902.4" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="902.4" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw10" x="902.4" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="925.2" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw11" x="925.2" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="925.2" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="925.2" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw11" x="925.2" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="925.2" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw11" x="925.2" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="948.0" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="948.0" y="96.8" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw11" x="948.0" y="119.6" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw11" x="948.0" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="948.0" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw11" x="948.0" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="948.0" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="970.8" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="970.8" y="96.8" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw11" x="970.8" y="119.6" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw11" x="970.8" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw11" x="970.8" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw11" x="970.8" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw11" x="970.8" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="993.6" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw12" x="993.6" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="993.6" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw12" x="993.6" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="993.6" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw12" x="993.6" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="993.6" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="1016.4" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw12" x="1016.4" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw12" x="1016.4" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="1016.4" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw12" x="1016.4" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="1016.4" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="1016.4" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw12" x="1039.2" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="1039.2" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="1039.2" y="119.6" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw12" x="1039.2" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw12" x="1039.2" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="1039.2" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw12" x="1039.2" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw12" x="1062.0" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="1062.0" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="1062.0" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw12" x="1062.0" y="142.4" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw12" x="1062.0" y="165.2" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw12" x="1062.0" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw12" x="1062.0" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw13" x="1084.8" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw13" x="1084.8" y="96.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw13" x="1084.8" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw13" x="1084.8" y="142.4" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw13" x="1084.8" y="165.2" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw13" x="1084.8" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw13" x="1084.8" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw13" x="1107.6" y="74.0" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw13" x="1107.6" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw13" x="1107.6" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw13" x="1107.6" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw13" x="1107.6" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw13" x="1107.6" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw13" x="1107.6" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw13" x="1130.4" y="74.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw13" x="1130.4" y="96.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw13" x="1130.4" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw13" x="1130.4" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw13" x="1130.4" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw13" x="1130.4" y="188.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw13" x="1130.4" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1153.2" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1153.2" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1153.2" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw14" x="1153.2" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1153.2" y="165.2" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1153.2" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1153.2" y="210.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1176.0" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw14" x="1176.0" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1176.0" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw14" x="1176.0" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1176.0" y="165.2" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw14" x="1176.0" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1176.0" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw14" x="1198.8" y="74.0" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw14" x="1198.8" y="96.8" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1198.8" y="119.6" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw14" x="1198.8" y="142.4" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1198.8" y="165.2" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw14" x="1198.8" y="188.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw14" x="1198.8" y="210.8" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw15" x="1221.6" y="74.0" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw15" x="1221.6" y="96.8" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw15" x="1221.6" y="119.6" width="18" height="18" rx="3.5" fill="#F3EDFC" />
+  <rect class="yw15" x="1221.6" y="142.4" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="yw15" x="1221.6" y="165.2" width="18" height="18" rx="3.5" fill="#5B21B6" />
+  <rect class="yw15" x="1221.6" y="188.0" width="18" height="18" rx="3.5" fill="#DDD6FE" />
+  <rect class="yw15" x="1221.6" y="210.8" width="18" height="18" rx="3.5" fill="#A78BFA" />
+  <rect class="ls0" x="583.2" y="119.6" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls0" x="583.2" y="142.4" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls1" x="583.2" y="165.2" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls2" x="583.2" y="188.0" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls3" x="583.2" y="210.8" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls4" x="606.0" y="74.0" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls5" x="606.0" y="96.8" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls6" x="606.0" y="119.6" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls7" x="606.0" y="142.4" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls8" x="606.0" y="165.2" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls9" x="606.0" y="188.0" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls10" x="606.0" y="210.8" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls11" x="628.8" y="74.0" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls12" x="628.8" y="96.8" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls13" x="628.8" y="119.6" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls14" x="628.8" y="142.4" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <rect class="ls15" x="628.8" y="165.2" width="18" height="18" rx="3.5" fill="#7C3AED" stroke="#1E1035" stroke-width="1.5" />
+  <g transform="translate(36, 248)">
+      <rect x="0" y="0" width="388" height="72" rx="12" fill="#FAF7FF" stroke="#E4D7F5" stroke-width="1.2" />
+      <text x="18" y="24" font-size="11.5" font-weight="700" fill="#6E5A8A">TOTAL CONTRIBUTIONS</text>
+      <text x="18" y="54" font-size="22" font-weight="700" fill="#1E1035">986</text>
+      <text x="370" y="54" text-anchor="end" font-size="11.5" font-weight="400" fill="#6E5A8A">2025-12-21 -&gt; 2026-12-26</text>
+    </g>
+  <g transform="translate(446, 248)">
+      <rect x="0" y="0" width="388" height="72" rx="12" fill="#FAF7FF" stroke="#E4D7F5" stroke-width="1.2" />
+      <text x="18" y="24" font-size="11.5" font-weight="700" fill="#6E5A8A">CURRENT STREAK</text>
+      <text x="18" y="54" font-size="22" font-weight="700" fill="#1E1035">5 days</text>
+      <text x="370" y="54" text-anchor="end" font-size="11.5" font-weight="400" fill="#6E5A8A">2026-12-16 -&gt; 2026-12-20</text>
+    </g>
+  <g transform="translate(856, 248)">
+      <rect x="0" y="0" width="388" height="72" rx="12" fill="#FAF7FF" stroke="#E4D7F5" stroke-width="1.2" />
+      <text x="18" y="24" font-size="11.5" font-weight="700" fill="#6E5A8A">LONGEST STREAK</text>
+      <text x="18" y="54" font-size="22" font-weight="700" fill="#7C3AED">17 days</text>
+      <text x="370" y="54" text-anchor="end" font-size="11.5" font-weight="400" fill="#6E5A8A">2026-06-09 -&gt; 2026-06-25</text>
+    </g>
+</svg>

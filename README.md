@@ -1,54 +1,125 @@
-<h1 align="center">Hi there, I'm Hà Kiên 👋</h1>
-<h3 align="center">AI Agent Engineer | Passionate about building intelligent systems</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
+    <img src="profile/cards/header-light.svg" alt="HA KIEN profile header" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2196F3&center=true&vCenter=true&width=500&lines=AI+Agent+Engineer;Full-stack+Web+Developer;IoT+%26+Hardware+Enthusiast;Student+at+Lac+Hong+University" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg" />
+    <img src="profile/cards/about-light.svg" alt="About HA KIEN git log" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" />
+    <img src="profile/cards/stack-light.svg" alt="HA KIEN tech stack" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg" />
+    <img src="profile/cards/stats-light.svg" alt="HA KIEN GitHub stats" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg" />
+    <img src="profile/cards/languages-light.svg" alt="HA KIEN top languages" width="49%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg" />
+    <img src="profile/cards/streak-light.svg" alt="HA KIEN contribution streak" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-heading-light.svg" />
+    <img src="profile/cards/projects-heading-light.svg" alt="Featured projects heading" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hakien2525-pixel/SmartFinGuard-Extension">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-1-light.svg" />
+    <img src="profile/cards/project-1-light.svg" alt="SmartFinGuard-Extension project card" width="49%" />
+  </picture>
+  </a>
+  <a href="https://github.com/hakien2525-pixel/Extension-DigitalBanking">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-2-light.svg" />
+    <img src="profile/cards/project-2-light.svg" alt="Extension-DigitalBanking project card" width="49%" />
+  </picture>
   </a>
 </p>
 
----
-
-### 👨‍💻 Vài nét về mình
-
-- 🎓 Hiện đang là sinh viên tại **Đại học Lạc Hồng** (Lac Hong University).
-- 🤖 Đam mê nghiên cứu và phát triển các hệ thống AI, đặc biệt là **LLMs** và **LangChain**.
-- 🌐 Có kinh nghiệm xây dựng ứng dụng web với **React, Tailwind CSS, Django** và triển khai trên **Vercel**.
-- ⚡ Thích vọc vạch phần cứng, làm các dự án nhúng (IoT) với **ESP32, Arduino** và các loại cảm biến.
-- 💬 Hãy hỏi mình về: **Python, Prompt Engineering, AI Agents** hoặc **custom bàn phím cơ**.
-- 📫 Liên hệ qua Email: **hakien2525@gmail.com**
-- 🌍 Xem qua các dự án của mình tại Portfolio: **[sacviet.vercel.app](https://sacviet.vercel.app/#/)**
-
-### 🛠️ Công nghệ & Kỹ năng
-
-**AI & Data**
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white" />
-  <img src="https://img.shields.io/badge/LLMs-000000?style=for-the-badge&logo=openai&logoColor=white" />
+<p align="center">
+  <a href="https://github.com/hakien2525-pixel/giasu-AI-">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-3-light.svg" />
+    <img src="profile/cards/project-3-light.svg" alt="giasu-AI- project card" width="49%" />
+  </picture>
+  </a>
+  <a href="https://github.com/hakien2525-pixel/Porttofile">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/project-4-light.svg" />
+    <img src="profile/cards/project-4-light.svg" alt="Porttofile project card" width="49%" />
+  </picture>
+  </a>
 </p>
-
-**Web Development**
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-</p>
-
-**Hardware / Tools**
-<p>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-</p>
-
-### 📊 Thống kê GitHub
 
 <p align="center">
   <a href="https://github.com/hakien2525-pixel">
-    <img src="https://github-readme-stats.vercel.app/api?username=hakien2525-pixel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Hà Kiên's GitHub stats" />
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
+    <img src="profile/cards/link-1-light.svg" alt="GitHub link card" width="23%" />
+  </picture>
   </a>
-  <a href="https://github.com/hakien2525-pixel">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=hakien2525-pixel&theme=tokyonight&hide_border=true&background=0D1117" alt="Hà Kiên's GitHub Streak" />
+  <a href="https://sacviet.vercel.app/#/">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" />
+    <img src="profile/cards/link-2-light.svg" alt="Portfolio link card" width="23%" />
+  </picture>
   </a>
+  <a href="https://github.com/hakien2525-pixel/Porttofile">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
+    <img src="profile/cards/link-3-light.svg" alt="Desktop OS link card" width="23%" />
+  </picture>
+  </a>
+  <a href="mailto:hakien2525@gmail.com">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg" />
+    <img src="profile/cards/link-4-light.svg" alt="Email link card" width="23%" />
+  </picture>
+  </a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg" />
+    <img src="profile/cards/footer-light.svg" alt="git push origin main footer" width="100%" />
+  </picture>
 </p>

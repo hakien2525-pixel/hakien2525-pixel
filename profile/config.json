@@ -1,0 +1,130 @@
+{
+  "username": "hakien2525-pixel",
+  "headerName": "HA KIEN",
+  "fullName": "Hà Văn Kiên",
+  "role": "AI Agent Engineer & Full-Stack Developer",
+  "location": "Bien Hoa, Vietnam",
+  "avatar": "profile/avatar.jpg",
+  "about": [
+    {
+      "message": "Building SmartFin-Guard & autonomous AI agent workflows",
+      "date": "2026-12"
+    },
+    {
+      "message": "Exploring LangChain, multi-agent LLMs & Next.js systems",
+      "date": "2026-11"
+    },
+    {
+      "message": "Shipped Interactive Desktop OS Portfolio & Corporate eKYC Portal",
+      "date": "2026-09"
+    },
+    {
+      "message": "Started CS & AI engineering journey at Lac Hong University",
+      "date": "2025-12"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "OpenAI / LLM", "icon": "openai" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Django", "icon": "django" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Vercel", "icon": "vercel" },
+    { "name": "Arduino", "icon": "arduino" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "SmartFinGuard-Extension",
+      "url": "https://github.com/hakien2525-pixel/SmartFinGuard-Extension",
+      "description": "AI-powered automated credit appraisal and VAT invoice fraud detection for digital banking.",
+      "language": "TypeScript",
+      "languageColor": "#7C3AED",
+      "tags": ["FinTech", "AI Agent", "Next.js"]
+    },
+    {
+      "name": "Extension-DigitalBanking",
+      "url": "https://github.com/hakien2525-pixel/Extension-DigitalBanking",
+      "description": "Corporate digital banking portal integrating AI and eKYC for automated loan workflows.",
+      "language": "TypeScript",
+      "languageColor": "#7C3AED",
+      "tags": ["Banking", "eKYC", "TypeScript"]
+    },
+    {
+      "name": "giasu-AI-",
+      "url": "https://github.com/hakien2525-pixel/giasu-AI-",
+      "description": "Virtual AI tutor platform helping students study interactively with LLMs and Python.",
+      "language": "TypeScript",
+      "languageColor": "#7C3AED",
+      "tags": ["LLMs", "EdTech", "Python"]
+    },
+    {
+      "name": "Porttofile",
+      "url": "https://github.com/hakien2525-pixel/Porttofile",
+      "description": "Interactive desktop OS-inspired personal portfolio crafted with semantic HTML and CSS.",
+      "language": "HTML",
+      "languageColor": "#A855F7",
+      "tags": ["UI/UX", "Portfolio", "CSS3"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "sublabel": "@hakien2525-pixel",
+      "url": "https://github.com/hakien2525-pixel",
+      "icon": "github"
+    },
+    {
+      "label": "Portfolio",
+      "sublabel": "sacviet.vercel.app",
+      "url": "https://sacviet.vercel.app/#/",
+      "icon": "vercel"
+    },
+    {
+      "label": "Desktop OS",
+      "sublabel": "Porttofile",
+      "url": "https://github.com/hakien2525-pixel/Porttofile",
+      "icon": "globe"
+    },
+    {
+      "label": "Email",
+      "sublabel": "hakien2525@gmail.com",
+      "url": "mailto:hakien2525@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FFFFFF",
+      "surface": "#FAF7FF",
+      "border": "#E4D7F5",
+      "text": "#1E1035",
+      "secondary": "#6E5A8A",
+      "accent": "#7C3AED",
+      "accentSoft": "#EDE9FE",
+      "squares": ["#F3EDFC", "#DDD6FE", "#A78BFA", "#7C3AED", "#5B21B6"],
+      "face": ["#F3EDFC", "#E5DBFC", "#D0BFFC", "#B197FC", "#845EF7", "#5F3DC4", "#3B1D8E"],
+      "languages": ["#6D28D9", "#8B5CF6", "#A78BFA", "#C084FC", "#DDD6FE"]
+    },
+    "dark": {
+      "card": "#0E0918",
+      "surface": "#160F26",
+      "border": "#2E204B",
+      "text": "#FFFFFF",
+      "secondary": "#B4A4D4",
+      "accent": "#A78BFA",
+      "accentSoft": "#241740",
+      "squares": ["#1B132B", "#3B1E6D", "#6D28D9", "#8B5CF6", "#DDD6FE"],
+      "face": ["#1B132B", "#321C59", "#4C1D95", "#6D28D9", "#8B5CF6", "#C4B5FD", "#F5F3FF"],
+      "languages": ["#DDD6FE", "#A78BFA", "#8B5CF6", "#6D28D9", "#4C1D95"]
+    }
+  }
+}
